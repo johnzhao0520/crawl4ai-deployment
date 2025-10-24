@@ -1,0 +1,77 @@
+# Crawl4AI Git 忽略文件
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# ====================================
+# 🔒 安全：保护敏感文件和目录
+# ====================================
+
+# 环境变量文件（包含 API 密钥）
+.env.local
+.env.*.local
+.env.docker
+.env.production
+.env.render
+
+# API 密钥文件
+api_keys.txt
+*.key
+*.pem
+
+# 数据库文件
+*.db
+*.sqlite3
+
+# 模型文件（大文件）
+models/
+*.onnx
+*.pt
+*.pth
+*.h5
+
+# 缓存和临时文件
+.cache/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+
+# Node modules
+node_modules/
+
+# ====================================
+# 💡 说明：
+# 1. 这些文件包含敏感信息，绝不能提交到版本控制
+# 2. .env.template 是安全的模板文件，可以提交
+# 3. 实际的密钥通过平台环境变量配置
+# 4. 定期检查是否有意外的敏感文件被提交
